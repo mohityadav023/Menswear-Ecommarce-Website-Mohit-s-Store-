@@ -1,0 +1,308 @@
+/* Restyled ThankYouCard.css - Clean Box Container Style */
+.thank-you-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+}
+
+.thank-you-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  max-width: 480px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  animation: slideIn 0.3s ease-out;
+  cursor: default;
+  border: 1px solid #e9ecef;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-40px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  font-size: 1.5rem;
+  color: #6c757d;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-weight: 300;
+}
+
+.close-btn:hover {
+  background: #e9ecef;
+  color: #495057;
+  transform: rotate(90deg);
+}
+
+/* Success Icon */
+.success-icon {
+  margin-bottom: 1.5rem;
+}
+
+.checkmark {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #28a745, #20c997);
+  position: relative;
+  margin: 0 auto;
+  animation: checkmarkPop 0.6s ease-in-out;
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+@keyframes checkmarkPop {
+  0% {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.checkmark_stem {
+  position: absolute;
+  width: 6px;
+  height: 20px;
+  background: white;
+  left: 32px;
+  top: 26px;
+  transform: rotate(45deg);
+  animation: checkmarkStem 0.3s ease-in-out 0.3s both;
+  border-radius: 3px;
+}
+
+.checkmark_kick {
+  position: absolute;
+  width: 12px;
+  height: 6px;
+  background: white;
+  left: 26px;
+  top: 40px;
+  transform: rotate(-45deg);
+  animation: checkmarkKick 0.3s ease-in-out 0.6s both;
+  border-radius: 3px;
+}
+
+@keyframes checkmarkStem {
+  0% { height: 0; }
+  100% { height: 20px; }
+}
+
+@keyframes checkmarkKick {
+  0% { width: 0; }
+  100% { width: 12px; }
+}
+
+/* Content Styling */
+.thank-you-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: #212529;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.thank-you-message {
+  font-size: 1rem;
+  margin-bottom: 1.8rem;
+  color: #6c757d;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Order Summary Box */
+.order-summary {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.8rem;
+  text-align: left;
+}
+
+.order-summary h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 0.5rem;
+}
+
+.order-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.order-info p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: 0.3rem 0;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.order-info strong {
+  color: #212529;
+  font-weight: 600;
+}
+
+/* Action Buttons */
+.thank-you-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.view-orders-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.8rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.view-orders-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.continue-shopping-btn {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+  padding: 0.75rem 1.8rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.continue-shopping-btn:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+/* Footer */
+.thank-you-footer {
+  border-top: 1px solid #e9ecef;
+  padding-top: 1rem;
+  margin-top: 0;
+}
+
+.thank-you-footer p {
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .thank-you-card {
+    padding: 2rem 1.5rem;
+    margin: 1rem;
+    max-width: 95%;
+  }
+  
+  .thank-you-title {
+    font-size: 1.5rem;
+  }
+  
+  .thank-you-actions {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .view-orders-btn,
+  .continue-shopping-btn {
+    width: 100%;
+    padding: 0.85rem 1rem;
+  }
+  
+  .order-summary {
+    padding: 1rem;
+  }
+  
+  .checkmark {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .checkmark_stem {
+    left: 27px;
+    top: 22px;
+    height: 16px;
+  }
+  
+  .checkmark_kick {
+    left: 22px;
+    top: 32px;
+    width: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .thank-you-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .close-btn {
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 28px;
+    height: 28px;
+    font-size: 1.3rem;
+  }
+}
